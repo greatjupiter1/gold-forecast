@@ -156,7 +156,7 @@ draw();addEventListener('resize',draw);renderPrices();
 const shareText='🥇 قیمت و پیش‌بینی طلا؛ ایران و جهان\nطلای ۱۸ عیار: '+fa(Math.round(prices.gold18.price))+' تومان';
 document.getElementById('tgshare').href='https://t.me/share/url?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(shareText);
 document.getElementById('copybtn').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(location.href);document.getElementById('copybtn').textContent='✅ کپی شد'};
-fetch('https://gold-forecast.morteza-khpr.workers.dev/api/live').then(r=>r.json()).then(j=>{
+fetch('https://goldforecast.morteza-khpr.workers.dev/api/live').then(r=>r.json()).then(j=>{
  if(j&&j.prices){prices=j.prices;live=true;renderPrices()}
 }).catch(()=>{});
 </script>
